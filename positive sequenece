@@ -1,0 +1,30 @@
+/******************************************************************************
+
+                            Online Java Compiler.
+                Code, Compile, Run and Debug java program online.
+Write your code in this editor and press "Run" button to execute it.
+
+*******************************************************************************/
+
+public class Main
+{
+	public static void main(String[] args) {
+		int arr[]={1,2,3,-5,-7,3,2,1,4,5};
+		int cc=0,cs=0,m=0,t=0;
+		for(int i=0;i<arr.length;i++){
+		    if(arr[i]>0){
+		        cc++;
+		        cs+=arr[i];
+		        if(m<cc){
+		        m=cc;
+		        t=cs;
+		    }
+		    }
+		    else{
+		    cc=0;
+		    cs=0;
+		    }
+		}
+		System.out.println(m);
+	}
+}
